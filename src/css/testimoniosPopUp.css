@@ -1,0 +1,74 @@
+/* Estilo del Pop-up */
+.RelatosVideoPopUp {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilo del contenido dentro del pop-up */
+.Relatospopup-content {
+    
+    position: relative;
+    width: 80%;
+    max-width: 800px;
+    padding: 7px;
+  /*  background-color: #fff;
+    background-image: url(../Assets/IMG/ContextoInfoBG.webp);
+    */
+    background-color: rgba(193, 193, 193, 0);
+    background-size: cover;
+    background-position: center;    
+    border-radius: 5px;
+}
+
+/* Botón de cerrar */
+.Relatosclose-btn {
+    float: right;
+    position: static;
+    top: 10px;
+    right: 10px;
+    font-size: var(--font-size-h5);
+    cursor: pointer;
+    color: var(--color1);
+}
+
+/* Estilo del video */
+.Relatos-Popup-video {
+    width: 100%;
+    max-height: 500px;
+}
+
+/* Tablets */
+@media only screen and (max-width: 1024px) {
+    .RelatosVideoPopUp{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    .Relatospopup-content{
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+    .Relatos-Popup-video {
+        width: 100%;
+        max-height: 100vw;
+    }
+
+    /* Botón de cerrar */
+.Relatosclose-btn {
+    float: right;
+right: 20vw;
+}
+    
+}
+
+
+.Relatosclose-btn { min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; }

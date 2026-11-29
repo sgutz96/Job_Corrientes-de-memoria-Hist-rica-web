@@ -1,0 +1,62 @@
+/* Estilos para el popup */
+.video-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8); /* Fondo oscuro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    transition: opacity 2s ease-out; /* Transición para desvanecimiento */
+  }
+  
+  .popup-content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  #video-banner {
+    width: 100%;
+    height: 100%; /* El video ocupará toda la altura de la pantalla */
+    object-fit: cover; /* Asegura que el video cubra toda el área sin distorsionarse */
+    border-radius: 10px;
+  }
+  
+  /* El contenido de la página después de que se cierre el popup */
+  .contenido {
+    display: none;
+    transition: opacity 1s ease-in;
+  }
+  
+  /* La opacidad al final del video */
+  .video-popup.fade-out {
+    opacity: 0; /* Cambiar la opacidad a 0 para desvanecer */
+    pointer-events: none; /* Evitar que el popup sea interactivo mientras se desvanece */
+  }  
+
+/* Visitantes que ya vieron la intro en esta sesion */
+.intro-vista .video-popup { display: none; }
+
+.saltar-intro {
+  position: absolute;
+  right: 20px;
+  bottom: max(20px, env(safe-area-inset-bottom));
+  min-height: 44px;
+  padding: 10px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  z-index: 2;
+}
+.saltar-intro:hover { background: rgba(0, 0, 0, 0.8); }
+.saltar-intro:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }

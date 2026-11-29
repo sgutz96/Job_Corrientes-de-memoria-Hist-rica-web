@@ -1,0 +1,50 @@
+Corrientes de memoria Historica - cambios de esta version
+
+Rutas
+- Carpeta css unificada en minuscula (antes existian css y CSS).
+- histoy.CSS y histoy.JS renombrados a histoy.css y histoy.js.
+- type de los videos .webm corregido a video/webm.
+- testimonios.css apuntaba a carpeta1.png (inexistente); ahora usa carpeta2.webp.
+
+Pendientes que requieren archivos suyos
+- Assets/Videos/Relatos/Erika_Paula_Cruz_Gaitan_Gobernadora.mp4: en el repositorio era un puntero de Git LFS, no el video. Agregar el archivo real.
+- Experiencia-AR.html enlaza ./AR-Armada/index.html (carpeta no incluida).
+- Experiencia-Game.html enlaza juego.apk (archivo no incluido).
+- Capitulo1.html esta vacio.
+
+Optimizacion
+- Imagenes usadas convertidas a WebP (maximo 2000 px de ancho).
+- Videos recodificados a 1280 px; banner e intro sin audio.
+- AOS se cargaba tres veces; ahora una sola.
+- Imagenes con loading="lazy"; video de relatos con preload="none".
+- Archivos no referenciados (PSD, PNG originales, mp4 de LFS) retirados; estan en no-usados.zip.
+
+Experiencia de usuario (segunda version)
+- Intro: boton "Saltar intro" (tambien Escape), se muestra una vez por sesion, se omite con movimiento reducido, no bloquea el scroll si el video no arranca, y playsinline en iOS.
+- Idioma: html lang sigue al idioma activo (es/en) y la eleccion se recuerda en localStorage.
+- Musica: boton real con icono de sonido/silencio, aria-label y aria-pressed.
+- Movil: el menu se cierra al elegir una seccion, con Escape o clic fuera; boton de cerrar visible (antes blanco sobre fondo claro) y areas tactiles de 44 px; altura dvh en banner e historias; el video del popup de relatos ya no se recorta.
+
+Rendimiento (tercera version)
+- Peso total del sitio: de 93 MB a 32 MB (el original era de unos 414 MB).
+- Imagenes del carrusel y fondos pesados recomprimidos (WebP, maximo 1600 px); originales sin uso retirados.
+- Audio de fondo recodificado a 80 kbps y con preload="none" (solo se descarga al activar la musica).
+- Fuentes convertidas a WOFF2 (Montserrat 672 KB -> 200 KB) con font-display: swap y precarga.
+- Posters para los videos de intro y banner.
+- Hojas de estilo unidas y minificadas: un solo archivo css/bundle-*.css por tipo de pagina (antes 15 a 17 archivos).
+- JavaScript minificado. Los originales legibles estan en src/ (src/css y src/JS); para editar, modificar src y volver a generar.
+- AOS alojado en el propio sitio (antes se cargaba desde unpkg, tres veces) y cargado al final de la pagina.
+- FontAwesome eliminado (solo se usaba para un icono; ahora es un SVG en linea).
+- Las paginas secundarias ya no cargan scripts que solo funcionan en index (historia, relatos, carrusel, contexto).
+- .htaccess con compresion y cache para Apache. Si el hosting es Netlify, Vercel, GitHub Pages u otro, configurar cache y compresion en su panel.
+
+Idioma
+- El boton "Saltar intro" se muestra en el idioma elegido; si el visitante aun no eligio, aparece "Saltar / Skip".
+- Etiquetas accesibles del boton de musica y del menu movil cambian con el idioma.
+
+Traduccion de paginas secundarias (cuarta version)
+- Capitulo2, Capitulo3, Equipo y las cinco paginas de Experiencias ahora se traducen entre espanol e ingles con los botones de bandera.
+- JS/i18n-paginas.js contiene el diccionario (fuente en src/JS/i18n-paginas.js). Para cambiar o agregar un texto, editar el diccionario: la clave es el texto en espanol tal como aparece en la pagina.
+- Incluye menu, pie de pagina, titulos, descripciones, botones, cargos del equipo, textos alternativos de imagenes y el titulo de la pestana.
+- El idioma elegido se recuerda al pasar de una pagina a otra.
+- Nombres propios, telefono y direccion web no se traducen.

@@ -1,0 +1,240 @@
+header {
+  background-color: var(--color1);
+  padding: 3px 3vw;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: var(--imagen-sombreado-center);
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0.5vh 5vw;
+}
+
+.menu-left {
+  display: flex;
+  gap: 10px;
+}
+
+.menu-left img.logo {
+  height: 40px;
+  margin: 4px;
+  width: auto;
+}
+
+.menu-center,
+.menu-right {
+  display: flex;
+}
+
+.menu-center ul,
+.menu-right ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-center ul li,
+.menu-right ul li {
+  margin: 0;
+}
+
+.menu-center ul li a,
+.menu-right ul li a {
+  color: #e9d3ab;
+  text-decoration: none;
+  font-family: 'HTOWERT';
+  padding: 5px;
+  transition: text-decoration 0.3s ease;
+}
+
+.menu-center ul li a {
+  padding: 5px 10px;
+}
+
+.menu-right ul li a {
+}
+
+.menu-center ul li:not(:last-child),
+.menu-right > div:not(:last-child) {
+  border-right: 1px solid #e9d3ab;
+}
+
+.menu-right > div:not(:last-child) {
+  padding-right: 20px;
+}
+
+.menu-center ul li a:hover,
+.menu-right ul li a:hover {
+  text-decoration: underline;
+}
+
+.menu-right {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1vw;
+}
+
+/* Toggle para móviles/tablets */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .menu-center,
+  .menu-right {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+}
+
+/* Idiomas y redes */
+.image-idioma,
+.idiomas ul li img,
+.redes ul li img {
+  border-radius: 50%;
+  filter: grayscale(60%);
+  transition: filter 0.3s ease;
+}
+
+.redes ul li img:hover {
+  opacity: 0.7;
+}
+
+
+.idiomas ul li img:hover {
+  filter: grayscale(0%);
+}
+
+.menu-right .redes ul li a img {
+  filter: brightness(0) invert(1);
+}
+
+/* Mobile Popup */
+.mobile-menupopup {
+  visibility: hidden;
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mobile-menupopup-content {
+  background: rgba(255, 255, 255, 0.9) url('../Assets/IMG/Menu/ContextoInfoBG.webp') center/cover no-repeat;
+  padding: 20px;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 10px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: justify;
+}
+
+.menu-list-mobile ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.menu-list-mobile ul li {
+  margin-bottom: 20px;
+}
+
+.menu-list-mobile ul li a {
+  color: #333;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu-list-mobile ul li a:hover {
+  background-color: #f39c12;
+  color: #fff;
+}
+
+#close-mobile-menubtn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 44px;
+  height: 44px;
+  font-size: 28px;
+  line-height: 1;
+  color: #333;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-right-mobile .redes ul,
+.menu-right-mobile .idiomas ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.menu-right-mobile .redes ul li a img {
+  width: 30px;
+  height: 30px;
+}
+
+.menu-right-mobile .idiomas ul li a img {
+  width: 24px;
+  height: 24px;
+}
+
+
+/* Areas tactiles minimas de 44 px en el menu */
+.menu-toggle { padding: 10px; }
+.menu-right-mobile .redes ul li a,
+.menu-right-mobile .idiomas ul li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+.menu-list-mobile ul li a { display: inline-block; min-height: 44px; line-height: 24px; }
+.menu-toggle:focus-visible,
+.menu-list-mobile a:focus-visible,
+.idiomas a:focus-visible,
+#close-mobile-menubtn:focus-visible { outline: 3px solid #f39c12; outline-offset: 2px; }

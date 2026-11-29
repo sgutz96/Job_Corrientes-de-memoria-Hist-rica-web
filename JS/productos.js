@@ -1,15 +1,1 @@
-document.querySelectorAll(".card").forEach(card => {
-    card.addEventListener("click", function() {
-        const apkUrl = this.getAttribute("data-apk"); 
-        if (apkUrl) {
-            const a = document.createElement("a");
-            a.href = apkUrl;
-            a.setAttribute("download", apkUrl);
-            document.body.appendChild(a);
-            a.click();
-            document.body.removeChild(a);
-        } else {
-            alert("No hay un archivo disponible para descargar");
-        }
-    });
-});
+document.querySelectorAll(".card").forEach(e=>{e.addEventListener("click",function(){const e=this.getAttribute("data-apk");if(e){const t=document.createElement("a");t.href=e,t.setAttribute("download",e),document.body.appendChild(t),t.click(),document.body.removeChild(t)}else alert("No hay un archivo disponible para descargar")})});

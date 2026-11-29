@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8">
@@ -7,34 +7,12 @@
   <title>Corrientes de memoria</title>
   <link rel="icon" href="./Assets/IMG/Logos/normal-min.webp">
 
-  <!-- FontAwesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-
-  <link rel="stylesheet" href="./CSS/style.css">
-  <link rel="stylesheet" href="./CSS/VideoPopup.css">
-  <link rel="stylesheet" href="./CSS/menu.css">
-  <link rel="stylesheet" href="./CSS/banner.css">
-  <link rel="stylesheet" href="./CSS/Paralax.css">
-  <link rel="stylesheet" href="./CSS/about.css">
-  <link rel="stylesheet" href="./CSS/carrusel.css">
-  <link rel="stylesheet" href="./CSS/histoy.CSS">
-  <link rel="stylesheet" href="./CSS/teaser.css">
-  <link rel="stylesheet" href="./CSS/testimonios.css">
-  <link rel="stylesheet" href="./CSS/testimoniosPopUp.css">
-  <link rel="stylesheet" href="./CSS/experiencias.css">
-  <link rel="stylesheet" href="./CSS/fotter.css">
-
-  <head>
-    <!-- Incluye AOS CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
-    <!-- Incluye AOS JS -->
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-  </head>
 
 
-</head>
+  <link rel="preload" href="./Assets/Fonts/Montserrat-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/bundle-0c9616bc.css">
+
+ </head>
 
 <body>
   
@@ -65,17 +43,17 @@
           <ul>
             <li><a href="#"><img src="./Assets/SVG/icons8-instagram.svg" alt="Instagram" width="24" height="24"></a>
             </li>
-            <li><a href="#"><img src="./Assets/SVG/icons8-tiktok.svg" alt="TikTok" width="24" height="24"></a></li>
-            <li><a href="#"><img src="./Assets/SVG/icons8-youtube.svg" alt="YouTube" width="24" height="24"></a></li>
+            <li><a href="#"><img src="./Assets/SVG/icons8-tiktok.svg" alt="TikTok" width="24" height="24" loading="lazy" decoding="async"></a></li>
+            <li><a href="#"><img src="./Assets/SVG/icons8-youtube.svg" alt="YouTube" width="24" height="24" loading="lazy" decoding="async"></a></li>
           </ul>
         </div>
 
         <div class="idiomas">
           <ul>
             <li><a href="#" id="isEng"><img src="./Assets/SVG/usa.png" alt="English" width="24" height="24"
-                  id="isEng-img"></a></li>
+                  id="isEng-img" loading="lazy" decoding="async"></a></li>
             <li><a href="#" id="isEsp"><img src="./Assets/SVG/colombia.png" alt="Español" width="24" height="24"
-                  id="isEsp-img"></a></li>
+                  id="isEsp-img" loading="lazy" decoding="async"></a></li>
           </ul>
         </div>
       </div>
@@ -84,7 +62,7 @@
     <!-- Menú desplegable para móviles y tablet -->
     <div id="mobile-menupopup" class="mobile-menupopup">
       <div class="mobile-menupopup-content">
-        <div class="close-mobile-menubtn" id="close-mobile-menubtn">X</div>
+        <button type="button" class="close-mobile-menubtn" id="close-mobile-menubtn" aria-label="Cerrar menú">&times;</button>
         <div class="menu-list-mobile">
           <ul>
             <li><a href="#banner">INICIO</a></li>
@@ -95,19 +73,19 @@
         <div class="menu-right-mobile">
           <div class="redes">
             <ul>
-              <li><a href="#"><img src="./Assets/SVG/icons8-instagram.svg" alt="Instagram" width="24" height="24"></a>
+              <li><a href="#"><img src="./Assets/SVG/icons8-instagram.svg" alt="Instagram" width="24" height="24" loading="lazy" decoding="async"></a>
               </li>
-              <li><a href="#"><img src="./Assets/SVG/icons8-tiktok.svg" alt="TikTok" width="24" height="24"></a></li>
-              <li><a href="#"><img src="./Assets/SVG/icons8-youtube.svg" alt="YouTube" width="24" height="24"></a></li>
+              <li><a href="#"><img src="./Assets/SVG/icons8-tiktok.svg" alt="TikTok" width="24" height="24" loading="lazy" decoding="async"></a></li>
+              <li><a href="#"><img src="./Assets/SVG/icons8-youtube.svg" alt="YouTube" width="24" height="24" loading="lazy" decoding="async"></a></li>
             </ul>
           </div>
 
           <div class="idiomas">
             <ul>
               <li><a href="#" id="isEng-movil"><img src="./Assets/SVG/usa.png" alt="English" width="24" height="24"
-                    id="isEng-img-movil"></a></li>
+                    id="isEng-img-movil" loading="lazy" decoding="async"></a></li>
               <li><a href="#" id="isEsp-movil"><img src="./Assets/SVG/colombia.png" alt="Español" width="24" height="24"
-                    id="isEsp-img-movil"></a>
+                    id="isEsp-img-movil" loading="lazy" decoding="async"></a>
               </li>
             </ul>
           </div>
@@ -120,13 +98,13 @@
 
    <!-- Banner -->
    <div class="banner" id="banner">
-    <video autoplay muted loop class="banner-video">
-      <source src="./Assets/Videos/Banner/Banner.webm" type="video/mp4">
+    <video autoplay muted loop class="banner-video" poster="./Assets/IMG/poster-banner.webp">
+      <source src="./Assets/Videos/Banner/Banner.webm" type="video/webm">
       Tu navegador no soporta el video.
     </video>
     <div class="banner-info">
       <img class="banner-logo" src="./Assets/IMG/Logos/comprimido/sobre oscuros sin fondo-min.png" alt="Logo Corrientes de memoria"
-        srcset="">
+        srcset="" loading="lazy" decoding="async">
       <div class="banner-content">
       </div>
     </div>
@@ -137,16 +115,16 @@
   <!-- separator -->
   <div class="separator">
     <div class="separator-image color1">
-      <img src="./Assets/IMG/Paralax_4-min.webp" alt="">
+      <img src="./Assets/IMG/Paralax_4-min.webp" alt="" loading="lazy" decoding="async">
     </div>
     <div class="separator-image color2">
-      <img src="./Assets/IMG/Paralax_3-min.webp" alt="">
+      <img src="./Assets/IMG/Paralax_3-min.webp" alt="" loading="lazy" decoding="async">
     </div>
     <div class="separator-image color3">
-      <img src="./Assets/IMG/Paralax_2-min.webp" alt="">
+      <img src="./Assets/IMG/Paralax_2-min.webp" alt="" loading="lazy" decoding="async">
     </div>
     <div class="separator-image color4">
-      <img src="./Assets/IMG/Paralax_1-min.webp" alt="">
+      <img src="./Assets/IMG/Paralax_1-min.webp" alt="" loading="lazy" decoding="async">
     </div>
   </div>
 
@@ -165,7 +143,7 @@
 
       <!-- Sección derecha -->
       <div class="Aboutright-section" data-aos="fade-left" data-aos-duration="1000">
-        <img src="./Assets/IMG/About/BulletsAbout-min.webp" alt="Imagen del contexto" />
+        <img src="./Assets/IMG/About/BulletsAbout-min.webp" alt="Imagen del contexto" loading="lazy" decoding="async" />
       </div>
     </div>
   </section>
@@ -176,9 +154,9 @@
   <footer>
     <br>
     <ul class="footer-social">
-      <li><a href="#"><img src="./Assets/SVG/youtube.svg" alt="Instagram" width="20" height="30"></a></li>
-      <li><a href="#"><img src="./Assets/SVG/tiktok.svg" alt="TikTok" width="20" height="30"></a></li>
-      <li><a href="#"><img src="./Assets/SVG/yt.svg" alt="YouTube" width="20" height="30"></a></li>
+      <li><a href="#"><img src="./Assets/SVG/youtube.svg" alt="Instagram" width="20" height="30" loading="lazy" decoding="async"></a></li>
+      <li><a href="#"><img src="./Assets/SVG/tiktok.svg" alt="TikTok" width="20" height="30" loading="lazy" decoding="async"></a></li>
+      <li><a href="#"><img src="./Assets/SVG/yt.svg" alt="YouTube" width="20" height="30" loading="lazy" decoding="async"></a></li>
     </ul>
     <!-- Línea separadora -->
     <hr class="footer-line">
@@ -225,13 +203,13 @@
     <hr class="footer-line">
     <div class="footer-logos">
       <a href="https://www.armada.mil.co/" target="_blank">
-        <img src="./Assets/IMG/Logos/arm-min.webp" alt="Logo 1" class="footer-logo-img">
+        <img src="./Assets/IMG/Logos/arm-min.webp" alt="Logo 1" class="footer-logo-img" loading="lazy" decoding="async">
       </a>
       <a href="https://www.usbbog.edu.co/" target="_blank">
-        <img src="./Assets/IMG/Logos/usb-min.webp" alt="Logo 2" class="footer-logo-img">
+        <img src="./Assets/IMG/Logos/usb-min.webp" alt="Logo 2" class="footer-logo-img" loading="lazy" decoding="async">
       </a>
       <a href="#" target="_blank">
-        <img src="./Assets/IMG/Logos/normal1-min.webp" alt="Logo 3" class="footer-logo-img">
+        <img src="./Assets/IMG/Logos/normal1-min.webp" alt="Logo 3" class="footer-logo-img" loading="lazy" decoding="async">
       </a>
     </div>
 
@@ -239,45 +217,21 @@
     <p class="footer-text">© 2025 Corrientes De Memoria. Todos los derechos reservados.</p>
   </footer>
 
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 
 
 
+  <script src="./JS/vendor/aos.js"></script>
   <script>
 
     AOS.init();
   </script>
 
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      const image = document.getElementById("relatosVideo");
-
-      function updateAOS() {
-        const width = window.innerWidth;
-
-        if (width <= 1023) {
-          image.setAttribute("data-aos", "fade-up");
-        } else {
-          image.setAttribute("data-aos", "fade-left");
-        }
-      }
-
-      updateAOS(); // Ejecuta al cargar
-      window.addEventListener("resize", updateAOS); // Ejecuta al cambiar el tamaño
-    });
-  </script>
 
 
   <script src="./JS/idioma.js"></script>
+  <script src="./JS/i18n-paginas.js"></script>
   <script src="./JS/Menutoggle.js"></script>
   <script src="./JS/paralax.js"></script>
-  <script src="./JS/contexto.js"></script>
-  <script src="./JS/histoy.JS"></script>
-  <script src="./JS/histoyPopUP.js"></script>
-  <script src="./JS/Relatos.js"></script>
-  <script src="./JS/testimoniosPopUp.js"></script>
-  <script src="./JS/carrusel.js"></script>
-  <script src="./JS/productos.js"></script>
 
 </body>
 
