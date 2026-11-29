@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Corrientes de memoria</title>
+  <title>Experiencia de realidad virtual | Corrientes de memoria</title>
   <link rel="icon" href="./Assets/IMG/Logos/normal-min.webp">
 
 
@@ -18,7 +18,7 @@
   
   <!-- Menú -->
   <header>
-    <nav id="menu" class="menu">
+    <nav id="menu" class="menu" aria-label="Principal">
       <div class="menu-left">
         <img src="./Assets/IMG/Logos/LogoNav-min.webp" alt="Logo" class="logo">
       </div>
@@ -94,6 +94,8 @@
       </div>
     </div>
   </header>
+  <main id="contenido" tabindex="-1">
+    <h1 class="sr-only">Experiencia de realidad virtual</h1>
 
 
     <!-- Banner -->
@@ -150,6 +152,8 @@
 
 
 
+  </main>
+
   <!-- Footer -->
   <footer>
     <br>
@@ -202,13 +206,13 @@
     </div>
     <hr class="footer-line">
     <div class="footer-logos">
-      <a href="https://www.armada.mil.co/" target="_blank">
-        <img src="./Assets/IMG/Logos/arm-min.webp" alt="Logo 1" class="footer-logo-img" loading="lazy" decoding="async">
+      <a href="https://www.armada.mil.co/" target="_blank" rel="noopener noreferrer">
+        <img src="./Assets/IMG/Logos/arm-min.webp" alt="Armada de Colombia" class="footer-logo-img" loading="lazy" decoding="async">
       </a>
-      <a href="https://www.usbbog.edu.co/" target="_blank">
-        <img src="./Assets/IMG/Logos/usb-min.webp" alt="Logo 2" class="footer-logo-img" loading="lazy" decoding="async">
+      <a href="https://www.usbbog.edu.co/" target="_blank" rel="noopener noreferrer">
+        <img src="./Assets/IMG/Logos/usb-min.webp" alt="Universidad de San Buenaventura" class="footer-logo-img" loading="lazy" decoding="async">
       </a>
-      <a href="#" target="_blank">
+      <a href="#" target="_blank" rel="noopener noreferrer">
         <img src="./Assets/IMG/Logos/normal1-min.webp" alt="Logo 3" class="footer-logo-img" loading="lazy" decoding="async">
       </a>
     </div>
@@ -223,7 +227,7 @@
   <script src="./JS/vendor/aos.js"></script>
   <script>
 
-    AOS.init();
+    AOS.init({ disable: function () { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } });
   </script>
 
 
@@ -233,6 +237,7 @@
   <script src="./JS/Menutoggle.js"></script>
   <script src="./JS/paralax.js"></script>
 
+  <script src="./JS/a11y.js"></script>
 </body>
 
 </html>

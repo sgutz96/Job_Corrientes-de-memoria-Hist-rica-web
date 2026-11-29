@@ -1,6 +1,20 @@
 // Traduccion de las paginas secundarias (es <-> en). Se activa desde cambiarIdioma() en idioma.js
 (function () {
   var T = {
+ "Nuestro Equipo | Corrientes de memoria": "Our Team | Corrientes de memoria",
+ "Capítulo 2 | Corrientes de memoria": "Chapter 2 | Corrientes de memoria",
+ "Capítulo 2": "Chapter 2",
+ "Capítulo 3 | Corrientes de memoria": "Chapter 3 | Corrientes de memoria",
+ "Capítulo 3": "Chapter 3",
+ "Documental | Corrientes de memoria": "Documentary | Corrientes de memoria",
+ "Experiencia de realidad aumentada | Corrientes de memoria": "Augmented reality experience | Corrientes de memoria",
+ "Experiencia de realidad aumentada": "Augmented reality experience",
+ "Juego móvil | Corrientes de memoria": "Mobile game | Corrientes de memoria",
+ "Juego móvil": "Mobile game",
+ "Libro de investigación | Corrientes de memoria": "Research book | Corrientes de memoria",
+ "Libro de investigación": "Research book",
+ "Experiencia de realidad virtual | Corrientes de memoria": "Virtual reality experience | Corrientes de memoria",
+ "Experiencia de realidad virtual": "Virtual reality experience",
  "Diagonal 40ª No. 8-37 Piso 8 Dirección de Apoyo a la Transición Bogotá – Colombia": "Diagonal 40ª No. 8-37 Floor 8, Transition Support Office, Bogotá – Colombia",
  "© 2025 Corrientes De Memoria. Todos los derechos reservados.": "© 2025 Corrientes De Memoria. All rights reserved.",
  "INICIO": "HOME",
@@ -44,7 +58,7 @@
  "Adéntrate en una experiencia educativa en Realidad Virtual a bordo del buque ARC Reyes. Recorre de manera interactiva sus diferentes áreas, aprende sobre sus funciones y conoce su papel estratégico en la región amazónica. Esta experiencia didáctica está diseñada para ofrecer una visión detallada del barco, permitiéndote explorar su interior desde una perspectiva inmersiva y accesible desde visores VR compatibles.": "Step into an educational Virtual Reality experience aboard the ARC Reyes vessel. Move interactively through its different areas, learn about their functions and discover its strategic role in the Amazon region. This didactic experience is designed to offer a detailed view of the ship, letting you explore its interior from an immersive perspective, accessible with compatible VR headsets.",
  "Explorar en VR": "Explore in VR"
 };
-  var A = {"Imagen del contexto": "Context image", "Nombre del miembro": "Team member name"};
+  var A = {"Armada de Colombia":"Colombian Navy","Universidad de San Buenaventura":"San Buenaventura University","Imagen del contexto": "Context image", "Nombre del miembro": "Team member name"};
   var guardados = new WeakMap();
   var atributos = new WeakMap();
   var tituloOriginal = document.title;

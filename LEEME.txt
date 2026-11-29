@@ -48,3 +48,18 @@ Traduccion de paginas secundarias (cuarta version)
 - Incluye menu, pie de pagina, titulos, descripciones, botones, cargos del equipo, textos alternativos de imagenes y el titulo de la pestana.
 - El idioma elegido se recuerda al pasar de una pagina a otra.
 - Nombres propios, telefono y direccion web no se traducen.
+
+Accesibilidad (quinta version)
+- Estructura: <main id="contenido">, h1 en cada pagina (oculto visualmente), titulo de pestana distinto por pagina, enlace "Saltar al contenido", nav con nombre, logos del pie con texto alternativo (Armada de Colombia, Universidad de San Buenaventura).
+- Foco visible en todos los elementos (doble anillo claro y oscuro).
+- Ventanas emergentes (contexto, historia, relatos, menu movil, intro): role="dialog" y aria-modal, el foco entra al abrir y vuelve al elemento de origen al cerrar, Escape cierra, Tab queda dentro, el fondo queda inerte. Los botones de cerrar ahora son <button>.
+- Miniaturas de relatos, selector de relatos y tarjetas de experiencias se pueden usar con teclado (Enter o Espacio) y tienen nombre accesible.
+- Movimiento: se respeta prefers-reduced-motion (sin AOS, parallax, video de fondo ni carrusel automatico). El video de fondo y el carrusel tienen boton de pausa; el carrusel tambien se detiene con el cursor o el foco encima.
+- Idioma: los botones de bandera marcan el idioma activo (aria-current) y las etiquetas accesibles cambian de idioma.
+- Enlaces con target="_blank" ahora llevan rel="noopener noreferrer".
+- Fuente en src/css/a11y.css y src/JS/a11y.js (el CSS ya esta incluido en los css/bundle-*.css).
+
+Pendientes de accesibilidad que requieren contenido
+- Subtitulos (.vtt) o transcripcion de los videos de relatos y del documental.
+- Enlaces con href="#" (redes sociales y el logo 3 del pie): faltan las direcciones reales.
+- Texto alternativo propio para cada postal del carrusel (todas usan el nombre del departamento).

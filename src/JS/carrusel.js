@@ -17,4 +17,4 @@ function moveCarousel(direction) {
     
 }
 
-setInterval(() => moveCarousel(1), 3000);
+setInterval(() => { if (!window.carruselPausado && !window.carruselHover) moveCarousel(1); }, 3000);

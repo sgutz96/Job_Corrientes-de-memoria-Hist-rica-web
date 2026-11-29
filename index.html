@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <script>try{if(sessionStorage.getItem("introVista")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro-vista")}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Corrientes de memoria</title>
+  <title>Corrientes de memoria: narrativa transmedia de la Amazonía</title>
   <link rel="icon" href="./Assets/IMG/Logos/normal-min.webp">
 
 
@@ -42,7 +42,7 @@
 
   <!-- Menú -->
   <header>
-    <nav id="menu" class="menu">
+    <nav id="menu" class="menu" aria-label="Principal">
       <div class="menu-left">
         <img src="./Assets/IMG/Logos/LogoNav-min.webp" alt="Logo" class="logo">
       </div>
@@ -118,6 +118,8 @@
       </div>
     </div>
   </header>
+  <main id="contenido" tabindex="-1">
+    <h1 class="sr-only titulo-index">Corrientes de memoria: narrativa transmedia de la Amazonía</h1>
 
 
   <!-- Banner -->
@@ -191,7 +193,7 @@
   <!-- Popup -->
   <div id="Aboutpopup" class="Aboutpopup">
     <div class="Aboutpopup-content">
-      <span id="AboutclosePopup" class="Aboutclose">&times;</span>
+      <button type="button" id="AboutclosePopup" class="Aboutclose" aria-label="Cerrar">&times;</button>
       <img src="./Assets/IMG/About/5-min.webp" alt="Imagen del contexto" class="popupimg" loading="lazy" decoding="async" />
       <div class="AboutPopUPConte">
         <h3 class="center-text">CORRIENTES DE MEMORIA</h3>
@@ -278,7 +280,7 @@
   <!-- Popup history-->
   <div id="historypopup" class="Aboutpopup">
     <div class="Aboutpopup-content">
-      <div id="historyclosePopup" class="Aboutclose">&times;</div>
+      <button type="button" id="historyclosePopup" class="Aboutclose" aria-label="Cerrar">&times;</button>
       <img src="./Assets/IMG/Hitoria/historias/IMG/his-1.webp" alt="Imagen del contexto" class="popupimg" id="asd" loading="lazy" decoding="async" />
       <p class="HistoryDerechos" id="HistoryDerechos">Derechos</p>
       <div class="AboutPopUPConte">
@@ -372,7 +374,7 @@
   <!-- Pop-Up -->
   <div id="RelatosVideoPopUp" class="RelatosVideoPopUp">
     <div class="Relatospopup-content">
-      <div class="Relatosclose-btn" id="Relatosclose-btn">&times;</div>
+      <button type="button" class="Relatosclose-btn" id="Relatosclose-btn" aria-label="Cerrar">&times;</button>
       <video class="Relatos-Popup-video" id="Relatos-Popup-video" controls preload="none">
         <source id="RelatosPopUpVideo" src="./Assets/Videos/Relatos/Arnold comunidad apapois.webm" type="video/webm">
         Tu navegador no soporta el formato de video.
@@ -722,6 +724,8 @@
   </div>
 
 
+  </main>
+
   <!-- Footer -->
   <footer>
     <br>
@@ -774,13 +778,13 @@
     </div>
     <hr class="footer-line">
     <div class="footer-logos">
-      <a href="https://www.armada.mil.co/" target="_blank">
-        <img src="./Assets/IMG/Logos/arm-min.webp" alt="Logo 1" class="footer-logo-img" loading="lazy" decoding="async">
+      <a href="https://www.armada.mil.co/" target="_blank" rel="noopener noreferrer">
+        <img src="./Assets/IMG/Logos/arm-min.webp" alt="Armada de Colombia" class="footer-logo-img" loading="lazy" decoding="async">
       </a>
-      <a href="https://www.usbbog.edu.co/" target="_blank">
-        <img src="./Assets/IMG/Logos/usb-min.webp" alt="Logo 2" class="footer-logo-img" loading="lazy" decoding="async">
+      <a href="https://www.usbbog.edu.co/" target="_blank" rel="noopener noreferrer">
+        <img src="./Assets/IMG/Logos/usb-min.webp" alt="Universidad de San Buenaventura" class="footer-logo-img" loading="lazy" decoding="async">
       </a>
-      <a href="#" target="_blank">
+      <a href="#" target="_blank" rel="noopener noreferrer">
         <img src="./Assets/IMG/Logos/normal1-min.webp" alt="Logo 3" class="footer-logo-img" loading="lazy" decoding="async">
       </a>
     </div>
@@ -802,7 +806,7 @@
   <script src="./JS/vendor/aos.js"></script>
   <script>
 
-    AOS.init();
+    AOS.init({ disable: function () { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } });
   </script>
 
   <script>
@@ -839,6 +843,7 @@
   <script src="./JS/productos.js"></script>
   <script src="./JS/musica.js"></script>
 
+  <script src="./JS/a11y.js"></script>
 </body>
 
 </html>

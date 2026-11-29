@@ -335,4 +335,5 @@ function etiquetasA11y() {
     if (t) t.setAttribute("aria-label", en ? "Open menu" : "Abrir menú");
     var c = document.getElementById("close-mobile-menubtn");
     if (c) c.setAttribute("aria-label", en ? "Close menu" : "Cerrar menú");
+    if (typeof a11yEtiquetas === "function") a11yEtiquetas();
 }
